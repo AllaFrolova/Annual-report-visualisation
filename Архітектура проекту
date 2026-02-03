@@ -1,0 +1,22 @@
+# архітектура проекту
+project/
+│
+├── data/                # всі дані
+│   ├── raw/             # сирі дані (з Word / Excel)
+│   ├── processed/       # підготовлені таблиці
+│
+├── assets/              # стилі, іконки
+│   └── style.css
+│
+├── layouts/             # екрани
+│   ├── screen_1a_map.py
+│   ├── screen_1b_kpi.py
+│   ├── screen_2_people.py
+│   ├── screen_3_social.py
+│   ├── screen_4_map.py
+│   ├── screen_5a_finance.py
+│   ├── screen_5b_process.py
+│   └── screen_final.py
+│
+├── app.py               # збірка всього
+└── requirements.txt
